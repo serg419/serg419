@@ -16,4 +16,4 @@ Currently working as **AI Lead Developer at GEGI**, where I integrate AI-powered
 
 #### Connect
 
-- 📍 Berlin, Germany
+- 🇰🇬 Bishkek, Kyrgyzstan
